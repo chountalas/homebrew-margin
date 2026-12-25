@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 cask "margin" do
-  version "0.16"
+  version "0.17"
   sha256 :no_check
 
   url "https://marginbrowser.com/download/Margin-for-Mac.zip"
